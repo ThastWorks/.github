@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/based_in-Bor%C3%A5s-000?style=for-the-badge" alt="Based in Borås">
+  <img src="https://img.shields.io/badge/based_in-Sweden-000?style=for-the-badge" alt="Based in Sweden">
   <img src="https://img.shields.io/badge/working_across-continents-000?style=for-the-badge" alt="Working across continents">
   <img src="https://img.shields.io/badge/register-en--GB%20%7C%20sv--SE-000?style=for-the-badge" alt="Language register en-GB / sv-SE">
 </p>
@@ -37,47 +37,36 @@
 
 ## About
 
-Thåst Works is a broadcast production collective. We build content and structure for live television, studio and outside broadcast — from first sketch to final frame. Editorially, artistically, technically. A television production is always a craft under time pressure, and we carry the responsibility for the signal, for the story, for the people behind and in front of the camera.
+Thåst Works is a broadcast production collective. We build content and structure for live television, studio and outside broadcast, from first sketch to final frame. Editorially, artistically, technically. A television production is always a craft under time pressure, and we carry the responsibility for the signal, for the story, for the people behind and in front of the camera.
 
-Most of what we do lives in trucks, control rooms and OB compounds and never makes it to a public repository. What you will find here is the tooling we build to keep those productions honest: protocol glue, timing auditors, playout helpers, signal instrumentation, and the occasional experiment we couldn't *not* open-source.
-
-## Capability clusters
-
-| Cluster | What it looks like on air |
-|---|---|
-| **Engineer in Charge (EIC)** | Technical leadership of the live production — from patching to playout to post-show wrap. |
-| **Vision engineering** | Camera shading, colour science, signal discipline across every SDI and IP path. |
-| **OB technical coordination** | End-to-end responsibility for the outside broadcast chain: trucks, comms, feeds, transmission. |
-| **Esports broadcast production** | Tournament-scale live TV for the games industry — international distribution, multi-language feeds, very large audiences. |
-| **Broadcast tooling** | The code in this org. Open where we can, instrumented where we can't. |
+Most of what we do lives in trucks, galleries and OB compounds and never makes it to a public repository. What you will find here is the tooling we build to keep those productions honest, protocol glue and the occasional experiment we couldn't *not* open-source.
 
 ## How we build
 
-We write software for environments where there is no second chance. That shapes every decision below.
+We write software for environments where second chances are rare. That shapes decisions.
 
 ### Do
 
-- **Ship deterministic behaviour.** Same input, same output, every take.
-- **Design the failure mode first.** Every signal path has a documented rollback.
-- **Measure, don't guess.** Loudness to EBU&nbsp;R128. Timing to PTP. Peaks to true peak. The meter is the authority.
-- **Document like the rollback depends on it.** Because it does.
-- **Keep a one-pager in the truck.** A paper printout is a redundancy layer.
-- **Write in British English.** Dates in ISO&nbsp;8601. Units in SI. Loudness in LUFS.
-- **Instrument everything.** If it didn't emit a log line with a timecode, it didn't happen.
+- **Ship deterministic behaviour.**
+- **Design the failure mode first.**
+- **Measure, don't guess.**
+- **Document like the rollback depends on it.**
+- **Keep a one-pager in the gallery.**
+- **Write in English.** Dates in ISO&nbsp;8601.
+- **Instrument everything.**
 
 ### Don't
 
-- **Prefer clever over correct.** Broadcast hates clever. We choose the boring, battle-tested path almost every time.
-- **Mock the hardware.** Mocked tests pass; racks fail.
-- **Over-automate.** We do not automate a workflow we haven't first rehearsed by hand.
-- **Ship silent failures.** A log line that hides is a bug we haven't found yet.
-- **Patch around a failing converter.** Replace the part. Move on.
-- **Treat `-6 dBFS` as a loudness target.** That is not what R128 means.
-- **Deploy on a Friday.** If it cannot wait until Monday, it cannot wait until rehearsal.
+- **Prefer clever over correct.**
+- **Mock the hardware.**
+- **Over-automate.**
+- **Ship silent failures.**
+- **Patch around.**
+- **Deploy on a Friday.**
 
 ## The stack we trust
 
-Selected building blocks. Not exhaustive — just the ones we reach for without thinking.
+Selected building blocks. Not exhaustive.
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-000?style=flat-square)
 ![Node.js](https://img.shields.io/badge/-Node.js-000?style=flat-square)
@@ -97,50 +86,6 @@ Selected building blocks. Not exhaustive — just the ones we reach for without 
 ![EBU R128](https://img.shields.io/badge/-EBU_R128-000?style=flat-square)
 ![Cloudflare](https://img.shields.io/badge/-Cloudflare-000?style=flat-square)
 
-## Notes from the field
-
-> [!NOTE]
-> A live production is a choreography of small promises — to the viewer, to the anchor, to the cue card that said "30 seconds." Every frame that leaves the truck is a promise kept.
-
-> [!TIP]
-> The most useful broadcast tool you will ever write is the one that prints a timecode next to every state change. Every other feature is an optimisation.
-
-> [!IMPORTANT]
-> Redundant signal paths are not a luxury. They are the definition of *live*.
-
-## Working with us
-
-<details>
-<summary><strong>What to send in a first email</strong></summary>
-
-- Dates, venue, and whether the signal is SDI, IP (ST&nbsp;2110 / NDI / SRT), or a mix
-- The chain in one paragraph: source → switch → playout → encode → distribution
-- The failure mode you are most worried about
-- Known unknowns
-
-We reply faster to specific problems than to open-ended enquiries. A one-line brief beats a ten-slide deck.
-
-</details>
-
-<details>
-<summary><strong>How we engage</strong></summary>
-
-- **On-site roles:** EIC, Vision Engineer, Technical Coordinator, OB Supervisor
-- **Remote roles:** REMI workflows, signal instrumentation, automation authoring
-- **Tooling:** bespoke broadcast software, open-sourced where useful
-- **Advisory:** rundown review, loudness audits, timing audits, post-mortems
-
-</details>
-
-<details>
-<summary><strong>Languages and time zones</strong></summary>
-
-- Working languages: British English, Swedish
-- Primary time zone: Europe/Stockholm (CET/CEST)
-- Willing to run on CT, ET and APAC rotations when the production demands it
-
-</details>
-
 ## Find us
 
 | Surface | Link |
@@ -154,12 +99,10 @@ We reply faster to specific problems than to open-ended enquiries. A one-line br
 ---
 
 <p align="center">
-  <sub>Thåst Works · Borås, Sweden · Live to air. Live to tape. Live to the second.</sub>
+  <sub>Thåst Works · Sweden</sub>
 </p>
 
-<p align="center">
-  <sub><em>Every second is craft.</em></sub>
-</p>
+
 
 [website]: https://thast.works
 [email]: mailto:works@thast.works
